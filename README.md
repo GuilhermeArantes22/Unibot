@@ -1,6 +1,7 @@
 # UniBot
-
-Aplicação desktop com interface PySide6 e integração com Gemini para assistência ao aluno.
+O unibot é um projeto academico, seu foco é a criação de um agente de IA que possa auxiliar os alunos com questões envolvendo a secretaria da univaersidade.
+Contem uma aplicação desktop com interface PySide6 e integração com Gemini para assistência ao aluno.
+atualmente o Unibot possui uma Skill de "Trocar a senha", validando no Banco de dados e enviando um código de segurança por email.
 
 ## Requisitos
 

@@ -104,7 +104,7 @@ def trocar_senha_usando_RA(user_RA: str, codigo_digitado: str | None = None) -> 
     nova_senha = random.randint(100000, 999999)
     db.loc[indice[0], "Senha"] = nova_senha
     db.to_csv(ARQUIVO_USER, index=False, encoding="utf-8-sig")
-    CODIGOS_CONFIRMACAO.pop(str(user_RA), None)
+    CODIGOS_CONFIRMACAO.pop(ra_normalizado, None)
 
     return {
         "status": "ok",
